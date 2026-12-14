@@ -112,7 +112,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: mongo
-          image: docker.io/library/mongo:7@sha256:afef081f9a06e810d1781214234b8c0dab77f9f694567bf24b193b78d445491e
+          image: docker.io/library/mongo:7@sha256:1a9a2788f42f574f0f937c9c0c981fe84140a2b6bcb2777d9edcb7896ef19b97
           imagePullPolicy: IfNotPresent
           command:
             - mongod
@@ -487,5 +487,7 @@ spec:
                   kubectl rollout restart deployment/helios deployment/helios-proxy -n helios
                   kubectl rollout status deployment/helios -n helios --timeout=10m
                   kubectl rollout status deployment/helios-proxy -n helios --timeout=10m
+
+
 
 
